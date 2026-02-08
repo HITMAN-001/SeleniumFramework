@@ -1,0 +1,44 @@
+{
+    "contact_form": [
+        {
+            "name": "John Doe",
+            "email": "john.doe@example.com",
+            "phone": "+1-555-0100",
+            "message": "This is a test message for automation testing."
+        },
+        {
+            "name": "Jane Smith",
+            "email": "jane.smith@example.com",
+            "phone": "+1-555-0200",
+            "message": "Another test message with different data."
+        }
+    ],
+    "navigation_links": [
+        {
+            "name": "Home",
+            "url": "https://candymapper.com/"
+        },
+        {
+            "name": "Join Us",
+            "url": "https://candymapper.com/join-us"
+        },
+        {
+            "name": "Find My Candy",
+            "url": "https://candymapper.com/find-my-candy"
+        },
+        {
+            "name": "Halloween Party",
+            "url": "https://candymapper.com/halloween-party"
+        }
+    ],
+    "download_files": [
+        {
+            "name": "Vampire Image",
+            "filename": "vampire.jpg"
+        },
+        {
+            "name": "Zombie Image",
+            "filename": "Zombie.PNG"
+        }
+    ]
+}

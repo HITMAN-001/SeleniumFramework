@@ -1,0 +1,16 @@
+{
+  "base_url": "https://candymapper.com/",
+  "browser": "chrome",
+  "headless": false,
+  "implicit_wait": 0,
+  "explicit_wait": 10,
+  "page_load_timeout": 30,
+  "screenshot_on_failure": true,
+  "window_size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "download_directory": "downloads",
+  "log_level": "INFO",
+  "test_data_file": "data/test_data.json"
+}
